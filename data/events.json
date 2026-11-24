@@ -1,46 +1,6 @@
 {
-  "generatedAt": "2026-11-19T16:40:22.957Z",
+  "generatedAt": "2026-11-24T21:47:30.734Z",
   "events": [
-    {
-      "id": "rectcKBPnjv7vXM7t",
-      "title": "How Women Turn Influence into Impact ",
-      "series": "Local Chapter - DFW",
-      "platform": "Local Chapter - DFW",
-      "chapter": "DFW",
-      "url": "https://www.eventbrite.com/e/2003427765377?aff=oddtdtcreator",
-      "dateISO": "2026-11-19",
-      "timeDisplay": "November 19 • 6:00 PM – 8:00 PM CT"
-    },
-    {
-      "id": "recWd4XLhZx2K5Ccq",
-      "title": "Pouring Back Into You: Managing Stress, Expectations, and Energy During the Holidays",
-      "series": "Local Chapter - Washington DC",
-      "platform": "Local Chapter - Washington DC",
-      "chapter": "Washington DC",
-      "url": "https://www.eventbrite.com/e/2003724092700?aff=oddtdtcreator",
-      "dateISO": "2026-11-19",
-      "timeDisplay": "November 19 • 6:00 PM – 8:00 PM ET"
-    },
-    {
-      "id": "recs5g39PQAWMVP5D",
-      "title": "Content Build",
-      "series": "Friday Focus",
-      "platform": "Friday Focus",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/content-build-november-20-2026-340da4-fc10d7",
-      "dateISO": "2026-11-20",
-      "timeDisplay": "November 20 • 12:00 PM – 12:45 PM ET"
-    },
-    {
-      "id": "recjLnrQdyBvhjWuI",
-      "title": "Just Keep Rolling: How She Moves When It's Hard",
-      "series": "Monday Mastermind",
-      "platform": "Monday Mastermind",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-11-23-26",
-      "dateISO": "2026-11-23",
-      "timeDisplay": "November 23 • 12:00 PM – 12:30 PM ET"
-    },
     {
       "id": "recyi6V9ftFGGkhOs",
       "title": "Navigating the Season of Stress",
@@ -200,6 +160,36 @@
       "url": "https://innercircle.iawomen.com/c/iaw-events/monday-12-28-26",
       "dateISO": "2026-12-28",
       "timeDisplay": "December 28 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recQXEagCxCTHJgN7",
+      "title": "Wellness in 2027 for Leaders",
+      "series": "Local Chapters - Virtual",
+      "platform": "Local Chapters - Virtual",
+      "chapter": "Virtual Chapter",
+      "url": "https://www.eventbrite.com/e/2005413012304?aff=oddtdtcreator",
+      "dateISO": "2027-01-14",
+      "timeDisplay": "January 14 • 7:00 PM – 8:00 PM CT"
+    },
+    {
+      "id": "recyJeU490bixHNIj",
+      "title": "Networking",
+      "series": "Local Chapters - Virtual",
+      "platform": "Local Chapters - Virtual",
+      "chapter": "Virtual Chapter",
+      "url": "https://www.eventbrite.com/e/2005415312183?aff=oddtdtcreator",
+      "dateISO": "2027-02-11",
+      "timeDisplay": "February 11 • 12:00 PM – 1:00 PM CT"
+    },
+    {
+      "id": "recagljRSZcdRzjRJ",
+      "title": "networking",
+      "series": "Local Chapters - Virtual",
+      "platform": "Local Chapters - Virtual",
+      "chapter": "Virtual Chapter",
+      "url": "https://www.eventbrite.com/e/2005417390399?aff=oddtdtcreator",
+      "dateISO": "2027-03-11",
+      "timeDisplay": "March 11 • 7:00 PM – 8:00 PM CT"
     }
   ]
 }
