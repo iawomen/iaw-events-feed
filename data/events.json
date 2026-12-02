@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:27:37.240Z",
+  "generatedAt": "2026-12-02T20:30:57.106Z",
   "events": [
     {
       "id": "recGeuA7d9ahzP8Uk",
@@ -100,6 +100,16 @@
       "url": "https://www.linkedin.com/events/7533893510811254785?viewAsMember=true",
       "dateISO": "2026-12-15",
       "timeDisplay": "December 15 • 11:30 AM – 12:00 PM  ET"
+    },
+    {
+      "id": "recVvz6xJblgoNYAh",
+      "title": "",
+      "series": "Ask the Expert",
+      "platform": "Ask the Expert",
+      "chapter": "",
+      "url": "https://www.linkedin.com/events/7533988914462765058?viewAsMember=true",
+      "dateISO": "2026-12-16",
+      "timeDisplay": "December 16 • 2:00 PM – 2:30 PM ET"
     },
     {
       "id": "recedpydpbDujYxxN",
