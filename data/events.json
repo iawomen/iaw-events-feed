@@ -1,26 +1,6 @@
 {
-  "generatedAt": "2026-12-02T20:30:57.106Z",
+  "generatedAt": "2026-12-05T00:28:11.326Z",
   "events": [
-    {
-      "id": "recGeuA7d9ahzP8Uk",
-      "title": "From Surviving to Sustaining: A Leadership Conversation",
-      "series": "HERizon Insights",
-      "platform": "HERizon Insights",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/operator-to-owner-shift-dcbe2f",
-      "dateISO": "2026-12-02",
-      "timeDisplay": "December 2 • 1:00 PM – 2:00 PM ET"
-    },
-    {
-      "id": "recX3NJqhs91wNw9q",
-      "title": "Inside IAW: Open Office Hours with the President",
-      "series": "Maximize Your Membership + Virtual Coffee",
-      "platform": "Maximize Your Membership + Virtual Coffee",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/maximize-your-membership-dec-2026",
-      "dateISO": "2026-12-04",
-      "timeDisplay": "December 4 • 12:00 PM – 12:45 PM ET"
-    },
     {
       "id": "recpu3ajO7F815z6j",
       "title": "A Year Worth Looking At",
@@ -40,16 +20,6 @@
       "url": "https://www.eventbrite.com/e/2003933834042?aff=oddtdtcreator",
       "dateISO": "2026-12-08",
       "timeDisplay": "December 8 • 5:30 PM – 7:30 PM PT"
-    },
-    {
-      "id": "recevblx5WlUEWjUO",
-      "title": "2027 Vision Architecture: Designing the Year That Breaks Your Ceiling",
-      "series": "Roundtable",
-      "platform": "Roundtable",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/roundtable-12-2026",
-      "dateISO": "2026-12-09",
-      "timeDisplay": "December 9 • 2:00 PM – 3:00 PM ET"
     },
     {
       "id": "recbp63lVuwN8BZw2",
@@ -100,6 +70,16 @@
       "url": "https://www.linkedin.com/events/7533893510811254785?viewAsMember=true",
       "dateISO": "2026-12-15",
       "timeDisplay": "December 15 • 11:30 AM – 12:00 PM  ET"
+    },
+    {
+      "id": "recevblx5WlUEWjUO",
+      "title": "2027 Vision Architecture: Designing the Year That Breaks Your Ceiling",
+      "series": "Roundtable",
+      "platform": "Roundtable",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/roundtable-12-2026",
+      "dateISO": "2026-12-16",
+      "timeDisplay": "December 16 • 2:30 PM – 3:15 PM ET"
     },
     {
       "id": "recVvz6xJblgoNYAh",
