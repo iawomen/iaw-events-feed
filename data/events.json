@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-05T00:28:11.326Z",
+  "generatedAt": "2026-12-08T20:36:40.070Z",
   "events": [
-    {
-      "id": "recpu3ajO7F815z6j",
-      "title": "A Year Worth Looking At",
-      "series": "Monday Mastermind",
-      "platform": "Monday Mastermind",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-12-7-26",
-      "dateISO": "2026-12-07",
-      "timeDisplay": "December 7 • 12:00 PM – 12:30 PM ET"
-    },
     {
       "id": "recRz0X3ar8pCz7mL",
       "title": "The Next Best Version of You",
@@ -152,6 +142,26 @@
       "timeDisplay": "December 28 • 12:00 PM – 12:30 PM ET"
     },
     {
+      "id": "rectKtESwvUruvFeO",
+      "title": "Your 90-Day Intention: One Goal That Shapes the Quarter",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-1-4-27",
+      "dateISO": "2027-01-04",
+      "timeDisplay": "January 4 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recor7jhpd4mwIBiU",
+      "title": "Clarity Over Busy: What to Stop Doing in 2027",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-1-11-27",
+      "dateISO": "2027-01-11",
+      "timeDisplay": "January 11 • 12:00 PM – 12:30 PM ET"
+    },
+    {
       "id": "recQXEagCxCTHJgN7",
       "title": "Wellness in 2027 for Leaders",
       "series": "Local Chapters - Virtual",
@@ -160,6 +170,36 @@
       "url": "https://www.eventbrite.com/e/2005413012304?aff=oddtdtcreator",
       "dateISO": "2027-01-14",
       "timeDisplay": "January 14 • 7:00 PM – 8:00 PM CT"
+    },
+    {
+      "id": "recF8ryLzNUMtrKNS",
+      "title": "Decide and Commit: Ending the Overthinking Loop",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-1-25-27",
+      "dateISO": "2027-01-25",
+      "timeDisplay": "January 25 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "reccRcsCu57O6ugpt",
+      "title": "Ask Better: How to Make a Specific Ask People Say Yes To",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-2-1-27",
+      "dateISO": "2027-02-01",
+      "timeDisplay": "February 1 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recUkOS95ilKBXOpq",
+      "title": "Follow-Up Is the Strategy: Turning Contacts Into Relationships",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-2-8-27",
+      "dateISO": "2027-02-08",
+      "timeDisplay": "February 8 • 12:00 PM – 12:30 PM ET"
     },
     {
       "id": "recyJeU490bixHNIj",
@@ -172,6 +212,46 @@
       "timeDisplay": "February 11 • 12:00 PM – 1:00 PM CT"
     },
     {
+      "id": "recFegHoddvBJuGIy",
+      "title": "Give First: The Generosity Advantage",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-2-15-27",
+      "dateISO": "2027-02-15",
+      "timeDisplay": "February 15 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "rec213fr3tJW9lN8f",
+      "title": "Relationship Capital: The Network Behind Your Next Opportunity",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-2-22-27",
+      "dateISO": "2027-02-22",
+      "timeDisplay": "February 22 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recuQPIDNOWA9YQjx",
+      "title": "Lift as You Climb",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-3-1-27",
+      "dateISO": "2027-03-01",
+      "timeDisplay": "March 1 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recrbCKIcFDxizHa6",
+      "title": "Confidence Is a Verb | International Women's Day",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-3-8-27",
+      "dateISO": "2027-03-08",
+      "timeDisplay": "March 8 • 12:00 PM – 12:30 PM ET"
+    },
+    {
       "id": "recagljRSZcdRzjRJ",
       "title": "networking",
       "series": "Local Chapters - Virtual",
@@ -180,6 +260,36 @@
       "url": "https://www.eventbrite.com/e/2005417390399?aff=oddtdtcreator",
       "dateISO": "2027-03-11",
       "timeDisplay": "March 11 • 7:00 PM – 8:00 PM CT"
+    },
+    {
+      "id": "recnc1lhjiXe4evnk",
+      "title": "Speak Up: Owning the Room When It Matters",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-3-15-27",
+      "dateISO": "2027-03-15",
+      "timeDisplay": "March 15 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recxJhsA3xV3vinze",
+      "title": "Look Back to Leap Forward: Your Q1 Progress Check",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-3-22-27",
+      "dateISO": "2027-03-22",
+      "timeDisplay": "March 22 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recxFesNt9eYozeJa",
+      "title": "Your Next 90 Days: Plan Q2",
+      "series": "Monday Mastermind",
+      "platform": "Monday Mastermind",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-3-29-27",
+      "dateISO": "2027-03-29",
+      "timeDisplay": "March 29 • 12:00 PM – 12:30 PM ET"
     }
   ]
 }
