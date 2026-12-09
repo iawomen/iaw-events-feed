@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-08T20:36:40.070Z",
+  "generatedAt": "2026-12-09T14:38:55.700Z",
   "events": [
-    {
-      "id": "recRz0X3ar8pCz7mL",
-      "title": "The Next Best Version of You",
-      "series": "Local Chapters - Las Vegas",
-      "platform": "Local Chapters - Las Vegas",
-      "chapter": "Las Vegas",
-      "url": "https://www.eventbrite.com/e/2003933834042?aff=oddtdtcreator",
-      "dateISO": "2026-12-08",
-      "timeDisplay": "December 8 • 5:30 PM – 7:30 PM PT"
-    },
     {
       "id": "recbp63lVuwN8BZw2",
       "title": "Chaos to Calm: An Interactive Reset for Women in Leadership",
@@ -172,6 +162,26 @@
       "timeDisplay": "January 14 • 7:00 PM – 8:00 PM CT"
     },
     {
+      "id": "recwHxO7DjEimBaYF",
+      "title": "If You Knew You Couldn't Fail, What Would You Build in 2027?",
+      "series": "Roundtable",
+      "platform": "Roundtable",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/roundtable-1-2027",
+      "dateISO": "2027-01-20",
+      "timeDisplay": "January 20 • 2:00 PM – 3:00 PM ET"
+    },
+    {
+      "id": "recet0AOvUGDPJnZs",
+      "title": "",
+      "series": "Open Office Hours",
+      "platform": "Open Office Hours",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/open-office-hours-jan-2027",
+      "dateISO": "2027-01-22",
+      "timeDisplay": "January 22 • 12:00 PM – 12:45 PM ET"
+    },
+    {
       "id": "recF8ryLzNUMtrKNS",
       "title": "Decide and Commit: Ending the Overthinking Loop",
       "series": "Monday Mastermind",
@@ -180,6 +190,16 @@
       "url": "https://innercircle.iawomen.com/c/iaw-events/monday-1-25-27",
       "dateISO": "2027-01-25",
       "timeDisplay": "January 25 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recAISqEGfoxG4JVc",
+      "title": "The Relationship Map: Who You Need in Your Corner This Year",
+      "series": "Growth Lab",
+      "platform": "Growth Lab",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/growth-lab-january-2027",
+      "dateISO": "2027-01-26",
+      "timeDisplay": "January 26 • 7:00 PM – 8:00 PM ET"
     },
     {
       "id": "reccRcsCu57O6ugpt",
@@ -222,6 +242,26 @@
       "timeDisplay": "February 15 • 12:00 PM – 12:30 PM ET"
     },
     {
+      "id": "recYLR6MEwtLlDigi",
+      "title": "What Relationship Are You Overdue to Repair, Reignite or Release?",
+      "series": "Roundtable",
+      "platform": "Roundtable",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/roundtable-2-2027",
+      "dateISO": "2027-02-17",
+      "timeDisplay": "February 17 • 2:00 PM – 3:00 PM ET"
+    },
+    {
+      "id": "recnYTbwAGUmExGzs",
+      "title": "",
+      "series": "Open Office Hours",
+      "platform": "Open Office Hours",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/open-office-hours-feb-2027",
+      "dateISO": "2027-02-19",
+      "timeDisplay": "February 19 • 12:00 PM – 12:45 PM ET"
+    },
+    {
       "id": "rec213fr3tJW9lN8f",
       "title": "Relationship Capital: The Network Behind Your Next Opportunity",
       "series": "Monday Mastermind",
@@ -230,6 +270,16 @@
       "url": "https://innercircle.iawomen.com/c/iaw-events/monday-2-22-27",
       "dateISO": "2027-02-22",
       "timeDisplay": "February 22 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recSoyOlHBVB933m4",
+      "title": "Confidence in Action: Do the Thing You've Been Avoiding",
+      "series": "Growth Lab",
+      "platform": "Growth Lab",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/growth-lab-february-2027",
+      "dateISO": "2027-02-23",
+      "timeDisplay": "February 23 • 7:00 PM – 8:00 PM ET"
     },
     {
       "id": "recuQPIDNOWA9YQjx",
@@ -272,6 +322,26 @@
       "timeDisplay": "March 15 • 12:00 PM – 12:30 PM ET"
     },
     {
+      "id": "recK0KUqDdiO5JObg",
+      "title": "What Will Women's History Say About This Moment, and What Part Will You Play?",
+      "series": "Roundtable",
+      "platform": "Roundtable",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/roundtable-3-2027",
+      "dateISO": "2027-03-17",
+      "timeDisplay": "March 17 • 2:00 PM – 3:00 PM ET"
+    },
+    {
+      "id": "reczLMonCAL5jcApt",
+      "title": "",
+      "series": "Open Office Hours",
+      "platform": "Open Office Hours",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/open-office-hours-mar-2027",
+      "dateISO": "2027-03-19",
+      "timeDisplay": "March 19 • 12:00 PM – 12:45 PM ET"
+    },
+    {
       "id": "recxJhsA3xV3vinze",
       "title": "Look Back to Leap Forward: Your Q1 Progress Check",
       "series": "Monday Mastermind",
@@ -280,6 +350,16 @@
       "url": "https://innercircle.iawomen.com/c/iaw-events/monday-3-22-27",
       "dateISO": "2027-03-22",
       "timeDisplay": "March 22 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "rect2njv7SF1xTt18",
+      "title": "Be Seen: Build Your Visibility Plan for Q2",
+      "series": "Growth Lab",
+      "platform": "Growth Lab",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/c/iaw-events/growth-lab-march-2027",
+      "dateISO": "2027-03-23",
+      "timeDisplay": "March 23 • 7:00 PM – 8:00 PM ET"
     },
     {
       "id": "recxFesNt9eYozeJa",
