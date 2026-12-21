@@ -1,116 +1,6 @@
 {
-  "generatedAt": "2026-12-09T14:38:55.700Z",
+  "generatedAt": "2026-12-21T22:03:49.629Z",
   "events": [
-    {
-      "id": "recbp63lVuwN8BZw2",
-      "title": "Chaos to Calm: An Interactive Reset for Women in Leadership",
-      "series": "Local Chapters - Virtual",
-      "platform": "Local Chapters - Virtual",
-      "chapter": "Virtual Chapter",
-      "url": "https://www.eventbrite.com/e/1998890673814?aff=oddtdtcreator",
-      "dateISO": "2026-12-10",
-      "timeDisplay": "December 10 • 8:00 PM – 9:00 PM ET"
-    },
-    {
-      "id": "recw9GJjNP1He9Wid",
-      "title": "Speed Networking / Share Your Ask",
-      "series": "Friday Focus",
-      "platform": "Friday Focus",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/speed-networking-share-your-ask-december-11-2026-340da4-fc10d7-26e1bd",
-      "dateISO": "2026-12-11",
-      "timeDisplay": "December 11 • 12:00 PM – 12:45 PM ET"
-    },
-    {
-      "id": "rec2VIEXWvD33pmY2",
-      "title": "Your Year-End Self-Assessment",
-      "series": "Monday Mastermind",
-      "platform": "Monday Mastermind",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-12-14-26",
-      "dateISO": "2026-12-14",
-      "timeDisplay": "December 14 • 12:00 PM – 12:30 PM ET"
-    },
-    {
-      "id": "recCUP2JfzihVy6sd",
-      "title": "Proof.",
-      "series": "Growth Lab",
-      "platform": "Growth Lab",
-      "chapter": "",
-      "url": "http://innercircle.iawomen.com/c/iaw-events/growth-lab-december-2026",
-      "dateISO": "2026-12-15",
-      "timeDisplay": "December 15 • 7:00 PM – 8:00 PM ET"
-    },
-    {
-      "id": "recDc3AVBmCnTb108",
-      "title": "",
-      "series": "Ask the Expert",
-      "platform": "Ask the Expert",
-      "chapter": "",
-      "url": "https://www.linkedin.com/events/7533893510811254785?viewAsMember=true",
-      "dateISO": "2026-12-15",
-      "timeDisplay": "December 15 • 11:30 AM – 12:00 PM  ET"
-    },
-    {
-      "id": "recevblx5WlUEWjUO",
-      "title": "2027 Vision Architecture: Designing the Year That Breaks Your Ceiling",
-      "series": "Roundtable",
-      "platform": "Roundtable",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/roundtable-12-2026",
-      "dateISO": "2026-12-16",
-      "timeDisplay": "December 16 • 2:30 PM – 3:15 PM ET"
-    },
-    {
-      "id": "recVvz6xJblgoNYAh",
-      "title": "",
-      "series": "Ask the Expert",
-      "platform": "Ask the Expert",
-      "chapter": "",
-      "url": "https://www.linkedin.com/events/7533988914462765058?viewAsMember=true",
-      "dateISO": "2026-12-16",
-      "timeDisplay": "December 16 • 2:00 PM – 2:30 PM ET"
-    },
-    {
-      "id": "recedpydpbDujYxxN",
-      "title": "IAW DFW Holiday Soiree",
-      "series": "Local Chapters - DFW",
-      "platform": "Local Chapters - DFW",
-      "chapter": "DFW",
-      "url": "https://www.eventbrite.com/e/2003665683998?aff=oddtdtcreator",
-      "dateISO": "2026-12-17",
-      "timeDisplay": "December 17 • 6 PM – 8 PM CT"
-    },
-    {
-      "id": "recKmQZG8PA6k9E64",
-      "title": "Cheers: Celebrating Wins, Connections & New Beginnings",
-      "series": "Local Chapters - Washington DC",
-      "platform": "Local Chapters - Washington DC",
-      "chapter": "Washington DC",
-      "url": "https://www.eventbrite.com/e/2005700250441?aff=oddtdtcreator",
-      "dateISO": "2026-12-17",
-      "timeDisplay": "December 17 • 6:00 PM – 8:00 PM ET"
-    },
-    {
-      "id": "recdxr7bG5FGWYbyH",
-      "title": "Vision Board + Goal Setting: Look Ahead to 2027",
-      "series": "Friday Focus",
-      "platform": "Friday Focus",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/vision-board-goal-setting-look-ahead-to-2027-december-18-2026-340da4-fc10d7-26e1bd-13659a",
-      "dateISO": "2026-12-18",
-      "timeDisplay": "December 18 • 12:00 PM – 12:45 PM ET"
-    },
-    {
-      "id": "rec3QM24U2VxbiBGW",
-      "title": "Join us at IAW Las Vegas - Volunteer with us at The Just One Project!",
-      "series": "Local Chapters - Las Vegas",
-      "platform": "Local Chapters - Las Vegas",
-      "chapter": "Las Vegas",
-      "url": "https://www.eventbrite.com/e/1983103788816?aff=oddtdtcreator",
-      "dateISO": "2026-12-19",
-      "timeDisplay": "December 19 • 8:00 AM – 10:00 AM PT"
-    },
     {
       "id": "recKIpz1NvddiDFMK",
       "title": "How to Leave Things Behind",
@@ -150,6 +40,16 @@
       "url": "https://innercircle.iawomen.com/c/iaw-events/monday-1-11-27",
       "dateISO": "2027-01-11",
       "timeDisplay": "January 11 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recGoyXSz0BXOlw9T",
+      "title": "Aligned, Not Just Accomplished",
+      "series": "HERizon Insights",
+      "platform": "HERizon Insights",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/iaw-herizon-insights",
+      "dateISO": "2027-01-13",
+      "timeDisplay": "January 13 • 1:00 PM – 2:00 PM ET"
     },
     {
       "id": "recQXEagCxCTHJgN7",
@@ -202,6 +102,16 @@
       "timeDisplay": "January 26 • 7:00 PM – 8:00 PM ET"
     },
     {
+      "id": "rec338g4eP6khCeEX",
+      "title": "Burnout Isn't a Strategy",
+      "series": "HERizon Insights",
+      "platform": "HERizon Insights",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/iaw-herizon-insights",
+      "dateISO": "2027-01-27",
+      "timeDisplay": "January 27 • 1:00 PM – 2:00 PM ET"
+    },
+    {
       "id": "reccRcsCu57O6ugpt",
       "title": "Ask Better: How to Make a Specific Ask People Say Yes To",
       "series": "Monday Mastermind",
@@ -252,6 +162,16 @@
       "timeDisplay": "February 17 • 2:00 PM – 3:00 PM ET"
     },
     {
+      "id": "reclflh0YWBu8IPpe",
+      "title": "Leading Without Losing Yourself",
+      "series": "HERizon Insights",
+      "platform": "HERizon Insights",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/iaw-herizon-insights",
+      "dateISO": "2027-02-17",
+      "timeDisplay": "February 17 • 1:00 PM – 2:00 PM ET"
+    },
+    {
       "id": "recnYTbwAGUmExGzs",
       "title": "",
       "series": "Open Office Hours",
@@ -282,6 +202,16 @@
       "timeDisplay": "February 23 • 7:00 PM – 8:00 PM ET"
     },
     {
+      "id": "recCiFHcYDe6i9swQ",
+      "title": "Leading Under Pressure",
+      "series": "HERizon Insights",
+      "platform": "HERizon Insights",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/iaw-herizon-insights",
+      "dateISO": "2027-02-24",
+      "timeDisplay": "February 24 • 1:00 PM – 2:00 PM ET"
+    },
+    {
       "id": "recuQPIDNOWA9YQjx",
       "title": "Lift as You Climb",
       "series": "Monday Mastermind",
@@ -290,6 +220,16 @@
       "url": "https://innercircle.iawomen.com/c/iaw-events/monday-3-1-27",
       "dateISO": "2027-03-01",
       "timeDisplay": "March 1 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recvInjwOkqKlEA6S",
+      "title": "What's Next? Your Expertise Is the Asset",
+      "series": "HERizon Insights",
+      "platform": "HERizon Insights",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/iaw-herizon-insights",
+      "dateISO": "2027-03-03",
+      "timeDisplay": "March 3 • 1:00 PM – 2:00 PM ET"
     },
     {
       "id": "recrbCKIcFDxizHa6",
@@ -360,6 +300,16 @@
       "url": "https://innercircle.iawomen.com/c/iaw-events/growth-lab-march-2027",
       "dateISO": "2027-03-23",
       "timeDisplay": "March 23 • 7:00 PM – 8:00 PM ET"
+    },
+    {
+      "id": "rec2UzAfE5UZT0N75",
+      "title": "Season Finale: Culture Is the Strategy: Building Organizations Where People and Performance Win",
+      "series": "HERizon Insights",
+      "platform": "HERizon Insights",
+      "chapter": "",
+      "url": "https://innercircle.iawomen.com/iaw-herizon-insights",
+      "dateISO": "2027-03-24",
+      "timeDisplay": "March 24 • 1:00 PM – 2:00 PM ET"
     },
     {
       "id": "recxFesNt9eYozeJa",
