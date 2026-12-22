@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:23:15.930Z",
+  "generatedAt": "2026-12-22T21:46:45.631Z",
   "events": [
     {
       "id": "recvDfP9RkQaBZZds",
@@ -40,6 +40,16 @@
       "url": "https://innercircle.iawomen.com/c/iaw-events/monday-1-11-27",
       "dateISO": "2027-01-11",
       "timeDisplay": "January 11 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recZi0YEVKcTeXFmD",
+      "title": "",
+      "series": "Ask the Expert",
+      "platform": "Ask the Expert",
+      "chapter": "",
+      "url": "https://www.linkedin.com/events/7541255844877959168?viewAsMember=true",
+      "dateISO": "2027-01-11",
+      "timeDisplay": "January 11 • 2:00 PM – 2:30 PM ET"
     },
     {
       "id": "recGoyXSz0BXOlw9T",
