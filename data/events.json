@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-21T22:05:16.578Z",
+  "generatedAt": "2026-12-22T21:23:15.930Z",
   "events": [
-    {
-      "id": "recKIpz1NvddiDFMK",
-      "title": "How to Leave Things Behind",
-      "series": "Monday Mastermind",
-      "platform": "Monday Mastermind",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-12-21-26",
-      "dateISO": "2026-12-21",
-      "timeDisplay": "December 21 • 12:00 PM – 12:30 PM ET"
-    },
     {
       "id": "recvDfP9RkQaBZZds",
       "title": "Dear Future Me",
@@ -30,6 +20,16 @@
       "url": "https://innercircle.iawomen.com/c/iaw-events/monday-1-4-27",
       "dateISO": "2027-01-04",
       "timeDisplay": "January 4 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recX0WW3MVcKHjlJ5",
+      "title": "",
+      "series": "Ask the Expert",
+      "platform": "Ask the Expert",
+      "chapter": "",
+      "url": "https://www.linkedin.com/events/7541250404475416576?viewAsMember=true",
+      "dateISO": "2027-01-07",
+      "timeDisplay": "January 7 • 3:30 PM – 4:00 PM  ET"
     },
     {
       "id": "recor7jhpd4mwIBiU",
