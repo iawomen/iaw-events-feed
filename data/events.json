@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-22T21:46:45.631Z",
+  "generatedAt": "2026-12-30T14:20:00.687Z",
   "events": [
-    {
-      "id": "recvDfP9RkQaBZZds",
-      "title": "Dear Future Me",
-      "series": "Monday Mastermind",
-      "platform": "Monday Mastermind",
-      "chapter": "",
-      "url": "https://innercircle.iawomen.com/c/iaw-events/monday-12-28-26",
-      "dateISO": "2026-12-28",
-      "timeDisplay": "December 28 • 12:00 PM – 12:30 PM ET"
-    },
     {
       "id": "rectKtESwvUruvFeO",
       "title": "Your 90-Day Intention: One Goal That Shapes the Quarter",
@@ -300,6 +290,16 @@
       "url": "https://innercircle.iawomen.com/c/iaw-events/monday-3-22-27",
       "dateISO": "2027-03-22",
       "timeDisplay": "March 22 • 12:00 PM – 12:30 PM ET"
+    },
+    {
+      "id": "recn7Nt85ykydWCax",
+      "title": "Virtual Career Fair",
+      "series": "Career Fair (TalentAlly)",
+      "platform": "Career Fair (TalentAlly)",
+      "chapter": "",
+      "url": "https://jobfair.talentally.com/event/women-s-history-month-career-fair?source=iaw+promo&event_id=e44ef8d4-1a3a-415d-b5c2-fc6327226135&tab=61c637fd-cfa5-4903-a650-385c0075c803",
+      "dateISO": "2027-03-23",
+      "timeDisplay": "March 23 • 12:00 PM – 4:00 PM ET"
     },
     {
       "id": "rect2njv7SF1xTt18",
